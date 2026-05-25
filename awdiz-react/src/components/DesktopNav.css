@@ -1,0 +1,96 @@
+.desktop-nav {
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 500;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+.nav {
+  width: 86%;
+  margin: auto;
+}
+.navmenu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 62px;
+}
+.navlogo img {
+  height: 56px;
+  width: auto;
+}
+.navtwo ul {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.navtwo ul li { margin: 0; padding: 0; }
+.navtwo ul li a {
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: var(--font-mulish);
+  color: #384252;
+  transition: 0.2s;
+}
+.navtwo ul li a:hover {
+  background: var(--bg-light);
+  box-shadow: 0 0 0 3px var(--teal-light);
+}
+.navcourses {
+  display: inline-flex;
+  align-items: center;
+  background: var(--dark-blue);
+  color: white;
+  border-radius: 10px;
+  padding: 10px 16px;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: default;
+}
+.navtwo-courses { position: relative; }
+.mega-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 600px;
+  background: white;
+  border-top: 3px solid var(--teal-light);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+  border-radius: 0 0 12px 12px;
+  z-index: 1000;
+  padding: 20px;
+}
+.navtwo-courses:hover .mega-menu { display: block; }
+.mega-menu-content { display: flex; gap: 30px; }
+.mega-menu-content h3 {
+  font-size: 15px;
+  color: var(--dark-purple);
+  margin-bottom: 10px;
+  position: relative;
+}
+.mega-menu-content h3::after {
+  content: '';
+  width: 40px;
+  height: 2px;
+  background: var(--teal);
+  display: block;
+  margin-top: 4px;
+}
+.mega-menu-content ul li { margin-bottom: 6px; }
+.mega-menu-content ul li a {
+  font-size: 13px;
+  padding: 4px 0;
+  color: #555;
+}
+.mega-menu-content ul li a:hover {
+  color: var(--teal);
+  background: none;
+  box-shadow: none;
+}
+@media (max-width: 1199px) {
+  .desktop-nav { display: none; }
+}

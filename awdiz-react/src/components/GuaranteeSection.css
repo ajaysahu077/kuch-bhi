@@ -1,0 +1,92 @@
+.guarentee {
+  width: 100%;
+  padding: 80px 0;
+  background: var(--bg-light);
+}
+.guarentee-page {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.guarentee-image {
+  width: 45%;
+  overflow: hidden;
+  position: relative;
+  border-radius: 10px;
+}
+.guarentee-image img { width: 100%; }
+.news-content {
+  position: absolute;
+  right: 13px;
+  bottom: 0;
+}
+.circle-play-record {
+  width: 70px;
+  height: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--teal);
+  border-radius: 50%;
+  position: relative;
+  bottom: 18px;
+  left: 7px;
+}
+.circle-play-record:hover {
+  transform: scale(1.05);
+  transition: 0.2s;
+}
+.guarentee-content { width: 50%; }
+.guarentee-content h2 {
+  color: var(--dark-purple);
+  font-weight: 900;
+  font-size: calc(2vw + 1rem);
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+.guarentee-content p {
+  line-height: 1.7;
+  font-size: 16px;
+  font-family: var(--font-mulish);
+  margin-bottom: 30px;
+}
+.guarentee-rating {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.guarentee-rating-container {
+  width: 31%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 5px 0;
+}
+
+.reveal-left, .reveal-right {
+  opacity: 0;
+  transition: all 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+.reveal-left { transform: translateX(-60px); }
+.reveal-right { transform: translateX(60px); }
+.reveal-left.active, .reveal-right.active { opacity: 1; transform: translateX(0); }
+
+.pulse-glow {
+  animation: pulse-glow 1.5s infinite;
+}
+@keyframes pulse-glow {
+  0% { box-shadow: 0 0 0 0 rgba(0,125,111,0.7); }
+  70% { box-shadow: 0 0 0 15px rgba(0,125,111,0); }
+  100% { box-shadow: 0 0 0 0 rgba(0,125,111,0); }
+}
+
+@media (max-width: 1199px) {
+  .guarentee-page { flex-direction: column; }
+  .guarentee-image { width: 100%; margin-bottom: 30px; }
+  .guarentee-content { width: 100%; }
+}
+@media (max-width: 599px) {
+  .guarentee { padding: 40px 0; }
+  .guarentee-content h2 { font-size: 22px; }
+  .guarentee-rating-container { width: 100%; }
+}

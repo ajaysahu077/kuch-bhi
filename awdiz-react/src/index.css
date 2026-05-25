@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Mulish:wght@300;400;500;600;700;800;900&family=Nunito:wght@400;600;700;800;900&family=Hind:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+  --font-nunito: 'Nunito', sans-serif;
+  --font-mulish: 'Mulish', sans-serif;
+  --font-hind: 'Hind', sans-serif;
+  --font-poppins: 'Poppins', sans-serif;
+  --dark-blue: #022a9b;
+  --dark-purple: #272566;
+  --teal: #007d6f;
+  --teal-light: #99CBC5;
+  --bg-light: #edf8fA;
+  --bg-dark: #0F1523;
+  --white: #ffffff;
+  --gold: #ffd700;
+}
+
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-family: var(--font-nunito);
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  color: #384252;
+  overflow-x: hidden;
+  background: #fff;
+}
+
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+img { max-width: 100%; height: auto; display: block; }
+button { cursor: pointer; border: none; outline: none; font-family: inherit; }
+
+.container { width: 90%; margin: auto; }
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: var(--teal); border-radius: 3px; }

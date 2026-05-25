@@ -1,0 +1,80 @@
+.video-show {
+  background: linear-gradient(180deg, var(--teal-light) 0%, var(--bg-light) 56%, white 100%);
+  padding: 80px 0;
+}
+.video-show-page {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  gap: 40px;
+}
+.video-show-page-left {
+  width: 38%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.video-show-page-right { width: 60%; }
+.video-heading {
+  color: var(--dark-purple);
+  font-weight: 900;
+  font-size: calc(1.5vw + 1rem);
+  line-height: 1.5;
+  text-align: right;
+  margin-bottom: 30px;
+}
+.right-video-row { display: flex; gap: 15px; }
+.video-card { flex: 1; }
+.video-container {
+  width: 100%;
+  height: 220px;
+  position: relative;
+  z-index: 1;
+  border: 1px solid black;
+  box-shadow: 0 0 10px 5px rgba(0,0,0,0.3);
+  overflow: hidden;
+  border-radius: 10px;
+}
+.video-container iframe { width: 100%; height: 100%; border: none; }
+.video-container span { position: absolute; z-index: 2; }
+.video-container span:nth-child(1) {
+  top: 0; left: 0; width: 100%; height: 5px;
+  background: linear-gradient(to right, red, #9cc216);
+  animation: animate1 2s linear infinite;
+}
+.video-container span:nth-child(2) {
+  top: 0; right: 0; width: 5px; height: 100%;
+  background: linear-gradient(to bottom, red, #9cc216);
+  animation: animate2 2s linear infinite;
+  animation-delay: 1s;
+}
+.video-container span:nth-child(3) {
+  bottom: 0; right: 0; width: 100%; height: 5px;
+  background: linear-gradient(to left, red, #9cc216);
+  animation: animate3 2s linear infinite;
+}
+.video-container span:nth-child(4) {
+  top: 0; left: 0; width: 5px; height: 100%;
+  background: linear-gradient(to top, red, #9cc216);
+  animation: animate4 2s linear infinite;
+  animation-delay: 1s;
+}
+@keyframes animate1 { 0% { transform: translateX(-100%); } 100% { transform: translateX(100%); } }
+@keyframes animate2 { 0% { transform: translateY(-100%); } 100% { transform: translateY(100%); } }
+@keyframes animate3 { 0% { transform: translateX(100%); } 100% { transform: translateX(-100%); } }
+@keyframes animate4 { 0% { transform: translateY(100%); } 100% { transform: translateY(-100%); } }
+
+.reveal { opacity: 0; transition: all 0.7s ease; }
+.reveal.active { opacity: 1; }
+
+@media (max-width: 1199px) {
+  .video-show-page { flex-direction: column-reverse; }
+  .video-show-page-left { width: 100%; }
+  .video-show-page-right { width: 100%; }
+  .video-heading { text-align: center; }
+  .right-video-row { display: none; }
+}
+@media (max-width: 599px) {
+  .video-show { padding: 40px 0; }
+  .video-container { height: 200px; }
+}
